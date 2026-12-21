@@ -667,4 +667,37 @@ const cards = Array.from(grid.querySelectorAll(".card"));
   }
 })();
 </script>
+  <style>
+/* Acabamento moderno da loja */
+body {
+  background: #f7f5f1;
+}
+.card {
+  border-radius: 20px;
+  box-shadow: 0 8px 24px #40332112;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px #40332120;
+}
+.btn {
+  background: #a94346;
+  padding: 14px;
+  border-radius: 12px;
+  font-weight: 800;
+}
+.btn:hover {
+  background: #873438;
+}
+input, select {
+  min-height: 46px;
+}
+.pic {
+  background: #fff;
+}
+@media(max-width:480px) {
+  .card { border-radius: 14px; }
+  .btn { padding: 11px 8px; }
+}
+</style>
 </body></html>
