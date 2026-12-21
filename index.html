@@ -699,5 +699,61 @@ input, select {
   .card { border-radius: 14px; }
   .btn { padding: 11px 8px; }
 }
-</style>
+:root {
+  --gold: #f5c542;
+  --dark: #0b0d12;
+}
+html, body {
+  background: #0b0d12 !important;
+  color: #f5f5f5 !important;
+}
+header {
+  background: linear-gradient(135deg,#080a0e,#252525) !important;
+  border-bottom: 3px solid var(--gold) !important;
+}
+.brand span, .price, .section-title h2 {
+  color: var(--gold) !important;
+}
+.hero-content {
+  background: linear-gradient(135deg,#17191f,#292929) !important;
+  border: 1px solid #51431c !important;
+  border-radius: 22px !important;
+}
+.card {
+  background: #191b20 !important;
+  border: 1px solid #393939 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 22px #0008 !important;
+}
+.card:hover {
+  border-color: var(--gold) !important;
+  transform: translateY(-4px);
+}
+.pic {
+  background: #fff !important;
+  border-radius: 12px !important;
+}
+.pic img {
+  object-fit: contain !important;
+}
+.btn, .hero-cta {
+  background: var(--gold) !important;
+  color: #171717 !important;
+  border-radius: 12px !important;
+  font-weight: 800 !important;
+}
+input, select, .category-chips button {
+  border-radius: 12px !important;
+}
+.notice {
+  background: #242016 !important;
+  border-color: var(--gold) !important;
+  color: #fff !important;
+}
+footer {
+  background: #111318 !important;
+  color: #ddd !important;
+  border-top: 1px solid #51431c !important;
+}
+  </style>
 </body></html>
